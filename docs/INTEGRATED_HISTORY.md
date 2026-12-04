@@ -42,7 +42,7 @@ README にデプロイ説明を追加した後、Apache-2.0、Rheehose の著作
 
 ## S06 — Limits and evidence
 ### ko
-確認한 main 역사에는 6개 커밋과 5개 부모 관계가 있으며, 전체 PR·이슈·릴리스 목록 조회 결과는 비어 있었다. 태그 조회 및 전체 Git checkout은 완료되지 않았다. 애니메이션 보존, 목표 KB, 변환 결과 미리보기, 메타데이터 선택 동작, 오프라인 ZIP과 초대형 파일은 검증 또는 개선이 필요하다. 개별 기여자와 AI의 작업 분담은 확인하지 못했다. [E01] [E02] [E03] [E04] [E05] [E06]
+확인한 main 역사에는 6개 커밋과 5개 부모 관계가 있으며, 전체 PR·이슈·릴리스 목록 조회 결과는 비어 있었다. 태그 조회 및 전체 Git checkout은 완료되지 않았다. 애니메이션 보존, 목표 KB, 변환 결과 미리보기, 메타데이터 선택 동작, 오프라인 ZIP과 초대형 파일은 검증 또는 개선이 필요하다. 개별 기여자와 AI의 작업 분담은 확인하지 못했다. [E01] [E02] [E03] [E04] [E05] [E06]
 ### en
 The observed main history contains 6 commits and 5 parent edges; the queried PR, issue and release lists were empty. Tag retrieval and a full Git checkout were not completed. Animation preservation, target KB, transformed preview, metadata selection behavior, offline ZIP and very large files require verification or improvement. Individual contributor and AI attribution was not established. [E01] [E02] [E03] [E04] [E05] [E06]
 ### ja

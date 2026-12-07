@@ -2,6 +2,13 @@
 
 Notable imchips changes are recorded here. Semantic Versioning is intended for future releases. Entries below do not imply that a GitHub release or version tag was published.
 
+## Unreleased · README history entry (2026-12-07)
+
+### Documentation
+- Link the existing Korean, English and Japanese integrated history from the README project guide.
+- Archive the pre-existing history-check Actions workflow outside the active workflow directory to restore the project's documented no-GitHub-Actions policy; preserve its exact source and local check command.
+- Record the baseline failure and subsequent checks in [the review log](docs/README-REVIEW-2026-12-07.md). No image-processing code or Cloudflare setting changes.
+
 ## Unreleased — Open-source project foundation (2026-11-09)
 
 ### Added

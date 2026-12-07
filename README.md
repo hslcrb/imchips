@@ -42,7 +42,12 @@ Open `http://localhost:8000`. Service workers need HTTPS or localhost, not `file
 
 ```sh
 node scripts/check.mjs
+node scripts/build-history.mjs --test --check
 ```
+
+The second command checks the integrated history's parser cases and whether its tracked generated files match the Markdown source. After editing `docs/INTEGRATED_HISTORY.md`, regenerate with `node scripts/build-history.mjs`, then repeat the checks. These documentation commands do not add a build requirement to the image application.
+
+The former [history-check workflow](docs/ci/history-check.yml.txt) is preserved as text outside `.github/workflows/`; history checks are run locally under the project's no-GitHub-Actions policy.
 
 ## Repository guide
 
@@ -64,6 +69,7 @@ scripts/check.mjs         Optional static checks (no dependencies)
 ## Project documents
 
 - [Development history / 개발 전과정](docs/DEVELOPMENT_HISTORY.md)
+- [Integrated history / 한국어·English·日本語](docs/INTEGRATED_HISTORY.md): source evidence and verification limits.
 - [Architecture](docs/ARCHITECTURE.md)
 - [Cloudflare deployment and operations](docs/DEPLOYMENT.md)
 - [Test plan and verification status](docs/TESTING.md)
